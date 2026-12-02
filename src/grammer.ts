@@ -1,7 +1,7 @@
 /**
  * grammar.ts — the details file as data.
  *
- * DESIGN-DETAILS-002.md states the image count of every section on one
+ * DESIGN-DETAILS-001.md states the image count of every section on one
  * line, in one format, every time:
  *
  *   Image count: 3 images, for a maximum of 8 images in the section and a minimum of 3 images.
@@ -36,7 +36,7 @@ const SECTIONS = [
   "team", "partners", "guide", "validations", "door", "footer",
 ] as const;
 
-/** Bento Noir, from DESIGN-DETAILS-002.md. Used when D1 has no grammar. */
+/** Bento Noir, from DESIGN-DETAILS-001.md. Used when D1 has no grammar. */
 export const DEFAULT_SLOTS: SlotMap = {
   header:      { images: { min: 0, max: 0 }, stock: false },
   hero:        { images: { min: 3, max: 8 }, stock: true },

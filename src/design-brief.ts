@@ -27,6 +27,8 @@ const RENDERER_TOP_LEVEL = new Set([
   "components",
   "motion",
   "sections",
+  "responsive",
+  "dynamic",
 ]);
 
 /** Frontmatter is tokens. Strip it before the model sees anything. */
@@ -90,7 +92,7 @@ function condense(prose: string): string {
 }
 
 export interface DesignBriefOptions {
-  /** Hard cap on characters sent to the model. Default 7000 (~1.8k tokens). */
+  /** Hard cap on characters sent to the model. Default 20000 (~5k tokens). */
   maxChars?: number;
 }
 
@@ -99,7 +101,7 @@ export function designBrief(
   designMd: string | null | undefined,
   opts: DesignBriefOptions = {},
 ): string {
-  const maxChars = opts.maxChars ?? 7000;
+  const maxChars = opts.maxChars ?? 20000;
 
   let prose = "";
   try {

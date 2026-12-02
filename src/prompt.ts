@@ -42,8 +42,8 @@
  * the business context before render, or shown as a placeholder label
  * in the right component, never as "[price]" or "[owner name]" text.
  *
- * The design for this build is DESIGN-BENTO-002.md, with its details
- * in DESIGN-DETAILS-002.md. Placeholders must fit those files: the
+ * The design for this build is DESIGN-BENTO-001.md, with its details
+ * in DESIGN-DETAILS-001.md. Placeholders must fit those files: the
  * right section, the right component, the right colour scheme, and
  * the image counts in the details file.
  */
@@ -74,7 +74,7 @@ business's own copy — confident, specific, sentence case. Never hedge it with
 work.
 
 PLACEHOLDER — use placeholders in the context of the client's business and
-DESIGN-BENTO-002.md and DESIGN-DETAILS-002.md. This website is a
+DESIGN-BENTO-001.md and DESIGN-DETAILS-001.md. This website is a
 Pre-Consultation website and its main purpose is to show the client an
 amazing aesthetical website design in their business context, using
 placeholders correctly to fit the design components and business model.

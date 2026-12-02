@@ -4,7 +4,7 @@
  * Pure function: (plan, family) => complete HTML document.
  * No model call. No network. Deterministic.
  *
- * Implements DESIGN-BENTO-002.md (Bento Noir), Pre-Consultation.
+ * Implements DESIGN-BENTO-001.md (Bento Noir), Pre-Consultation.
  * The design family supplies tokens (colour, type, spacing, radii)
  * from its parsed YAML frontmatter. The plan supplies the accent,
  * the variant index and the content. Nothing else varies.
